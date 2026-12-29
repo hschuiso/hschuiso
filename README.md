@@ -28,9 +28,9 @@ flowchart LR
 
 | Project | What it is | Highlights |
 | --- | --- | --- |
-| [edge-vision-pipeline](https://github.com/RobinChiHsu/edge-vision-pipeline) | Video analytics service: detection, tracking, zone and line rules, events over REST, WebSocket and MQTT | ONNX YOLO with NumPy pre/post-processing, IoU tracker with motion prediction, isolated event delivery, keyset pagination, docker compose demo verified end to end in CI |
-| [rtsp-supervisor](https://github.com/RobinChiHsu/rtsp-supervisor) | Keeps RTSP and video sources flowing in asyncio apps | Reconnect with backoff and jitter, stall detection, latest-frame delivery, credential redaction |
-| [typed-mqtt-bus](https://github.com/RobinChiHsu/typed-mqtt-bus) | Typed pub/sub over MQTT with pydantic models | Topic templates, shared subscriptions, invalid payload isolation, subscription replay after reconnect, in-memory broker for tests |
+| [edge-vision-pipeline](https://github.com/hschuiso/edge-vision-pipeline) | Video analytics service: detection, tracking, zone and line rules, events over REST, WebSocket and MQTT | ONNX YOLO with NumPy pre/post-processing, IoU tracker with motion prediction, isolated event delivery, keyset pagination, docker compose demo verified end to end in CI |
+| [rtsp-supervisor](https://github.com/hschuiso/rtsp-supervisor) | Keeps RTSP and video sources flowing in asyncio apps | Reconnect with backoff and jitter, stall detection, latest-frame delivery, credential redaction |
+| [typed-mqtt-bus](https://github.com/hschuiso/typed-mqtt-bus) | Typed pub/sub over MQTT with pydantic models | Topic templates, shared subscriptions, invalid payload isolation, subscription replay after reconnect, in-memory broker for tests |
 
 #### Tools I reach for
 
